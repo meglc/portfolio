@@ -24,8 +24,8 @@ export const site = {
   /** Small status pill above your name on the home page. Set to "" to hide it. */
   availability: "Software Engineer at Wells Fargo",
 
-  // TODO: replace with your real domain once the site is deployed (e.g. https://megancarlson.dev).
-  url: "https://example.com",
+  // Update this if you move to a custom domain.
+  url: "https://megan-carlson.vercel.app",
 
   email: "megllcarlson@gmail.com",
 
