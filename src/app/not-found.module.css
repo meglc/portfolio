@@ -1,0 +1,23 @@
+.wrapper {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-4);
+  padding-block: clamp(5rem, 15vw, 9rem);
+  text-align: center;
+}
+
+.code {
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.wrapper h1 {
+  font-size: var(--text-3xl);
+}
+
+.text {
+  margin-bottom: var(--space-4);
+  color: var(--color-text-muted);
+}
